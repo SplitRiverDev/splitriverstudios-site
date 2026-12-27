@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Split River Studios</title>
+<meta name="description" content="Split River Studios LLC is an independent software studio that designs, builds and publishes apps.">
+<link rel="canonical" href="https://splitriverstudios.com/">
+<meta property="og:title" content="Split River Studios">
+<meta property="og:description" content="An independent software studio that designs, builds and publishes apps.">
+<meta property="og:url" content="https://splitriverstudios.com/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f5a41">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=National+Park:wght@400;600;800&display=swap">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Split River Studios","legalName":"Split River Studios LLC","url":"https://splitriverstudios.com/","email":"hello@splitriverstudios.com"}
+</script>
+<style>
+:root{color-scheme:light;--land:#1f5a41;--isle:#f1f5e4;--ink:#12291f;--soft:#3d5548;--line:#c3d0ae;--coral:#ff6b4a;--fork:clamp(230px,27vw,340px)}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--land);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;position:relative;color:var(--ink);font:400 17px/1.6 "National Park",ui-rounded,system-ui,sans-serif;overflow-x:clip}
+#river{position:absolute;inset:0 auto auto 0;display:block;pointer-events:none}
+header,main,footer{position:relative}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,52px);font-weight:800}
+h2{font-size:clamp(29px,4vw,42px);font-weight:800;margin-bottom:18px}
+h3{font-size:21px;font-weight:800;margin-bottom:6px}
+p{margin:0 0 14px;max-width:62ch}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+
+header,footer{display:flex;justify-content:space-between;align-items:center;color:#fff;padding:12px max(16px,3vw);min-height:68px}
+header a,footer a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;min-width:44px;justify-content:center;position:relative}
+header a:hover,footer a:hover{text-decoration:underline}
+.name{font-weight:800;font-size:clamp(16px,2vw,20px);white-space:nowrap}
+nav{display:flex;gap:clamp(12px,2vw,28px)}
+/* extra tap area, stopping halfway to the next control */
+header a::after,footer a::after{content:"";position:absolute;inset:-12px -6px}
+
+.wrap{max-width:calc(860px + 2*max(46px,13vw - 8px));margin:auto;padding-inline:max(46px,calc(13vw - 8px))}
+.hero{padding-top:calc(var(--fork)*.7);text-align:center}
+.hero h1{max-width:15ch;margin:0 auto 16px}
+.hero p{margin:0 auto 24px;max-width:44ch;font-size:19px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:8px 24px;border-radius:12px;background:var(--coral);color:var(--ink);font-weight:600;text-decoration:none}
+.btn.alt{background:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.btn:hover{filter:brightness(1.07)}
+.btn::after{content:"";position:absolute;inset:-7px}
+#contact .btn::after{inset:-22px}
+
+section{padding-top:clamp(84px,10vw,128px)}
+.lead{font-size:20px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 48px;margin-top:32px}
+.steps p{margin:0;color:var(--soft)}
+details{border-top:2px solid var(--line)}
+details:last-of-type{border-bottom:2px solid var(--line)}
+summary{cursor:pointer;padding:16px 36px 16px 0;font-weight:600;font-size:19px;line-height:1.3;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:50%;translate:0 -50%;font-size:28px;font-weight:400}
+[open]>summary::after{content:"\2212"}
+details p{color:var(--soft)}
+#support .faq{margin-top:28px}
+#privacy h3{margin-top:26px}
+dl{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr)}
+dt,dd{margin:0;padding:14px 0;border-top:2px solid var(--line)}
+dt{padding-right:36px;color:var(--soft)}dd{font-weight:600;overflow-wrap:anywhere}
+#contact{text-align:center;padding-bottom:calc(var(--fork)*.8)}
+#contact p{margin-inline:auto;max-width:34ch}
+footer{font-size:15px}
+footer p{margin:0;max-width:38vw}
+@media(max-width:700px){header .opt{display:none}dl{display:block}dt{padding-bottom:0}dd{border:0;padding-top:0}footer{align-items:flex-end}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<noscript><style>body{background:var(--isle)}header,footer{background:var(--land)}</style></noscript>
+</head>
+<body>
+<svg id="river" aria-hidden="true"></svg>
+
+<header>
+  <a class="name" href="#top">Split River Studios</a>
+  <nav aria-label="Main">
+    <a class="opt" href="#work">What we do</a>
+    <a class="opt" href="#apps">Apps</a>
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero wrap">
+    <h1>Split River Studios makes apps</h1>
+    <p>We’re an independent software studio. We design, build and publish our own apps, and look after them once they’re out.</p>
+    <div class="acts">
+      <a class="btn" href="mailto:hello@splitriverstudios.com">Email us</a>
+      <a class="btn alt" href="#work">What we do</a>
+    </div>
+  </div>
+
+  <section id="work" class="wrap">
+    <h2>What we do</h2>
+    <p class="lead">We take an app the whole way, from a rough idea to something you can download, and keep working on it after that.</p>
+    <div class="steps">
+      <div><h3>Design</h3><p>We work out what the app is for, sketch it, and try it on a real phone before we commit to it.</p></div>
+      <div><h3>Build</h3><p>We write the software ourselves and test it on the devices people will use it on.</p></div>
+      <div><h3>Publish</h3><p>We release our apps under our own name, through official app stores.</p></div>
+      <div><h3>Support</h3><p>We read the email people send us, fix what’s broken, and keep up with new system versions.</p></div>
+    </div>
+  </section>
+
+  <!-- APPS: when an app is out, replace the paragraphs below with its name, a sentence about it, and its App Store link. -->
+  <section id="apps" class="wrap">
+    <h2>Our apps</h2>
+    <p class="lead">Our apps are in development now.</p>
+    <p>As each one is released, you’ll find it here with a description, a download link, and its own privacy details. If you’d like to hear about a release or help test an app early, email us and say so.</p>
+  </section>
+
+  <section id="support" class="wrap">
+    <h2>Support</h2>
+    <p class="lead">For help with anything we make, email <a href="mailto:hello@splitriverstudios.com">hello@splitriverstudios.com</a>.</p>
+    <div class="faq">
+      <details open><summary>What should I put in a bug report?</summary><p>Tell us which app it is, your device model and system version, and what you were doing when it went wrong. A screenshot or screen recording helps a lot.</p></details>
+      <details><summary>How do I get a refund for an App Store purchase?</summary><p>Apple handles App Store payments and decides on refunds. You can ask for one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. If something in the app isn’t working, email us too so we can fix it.</p></details>
+      <details><summary>Can I suggest a feature?</summary><p>Yes, please do. Tell us what you’re trying to get done as well as the feature you have in mind.</p></details>
+      <details><summary>How do I ask about my data, or have it deleted?</summary><p>Email us from the address you used with the app and say what you’d like to see or have deleted.</p></details>
+    </div>
+  </section>
+
+  <section id="privacy" class="wrap">
+    <h2>Privacy</h2>
+    <p>This policy covers the website splitriverstudios.com, which is run by Split River Studios LLC. Each app we release will have its own privacy policy, linked from its App Store page and from this site.</p>
+    <h3>What this site collects</h3>
+    <p>We don’t use cookies, analytics, advertising or sign-up forms on this site.</p>
+    <h3>Services that help run it</h3>
+    <p>The site is hosted on GitHub Pages, and its typeface is loaded from Google Fonts. Like any web server, those services receive your IP address and basic browser details when the page loads, and handle them under their own privacy policies.</p>
+    <h3>When you email us</h3>
+    <p>We receive your email address and whatever you choose to write. We use it to reply and to fix the problem you’ve told us about. We don’t sell it or use it for advertising. To have your messages deleted, email us and ask.</p>
+    <h3>Changes</h3>
+    <p>If this policy changes, we’ll post the new version here. Last updated December 27, 2026.</p>
+  </section>
+
+  <section id="company" class="wrap">
+    <h2>Company</h2>
+    <dl>
+      <dt>Legal name</dt><dd>Split River Studios LLC</dd>
+      <dt>Business</dt><dd>App design, development and publishing</dd>
+      <dt>Website</dt><dd>splitriverstudios.com</dd>
+      <dt>Email</dt><dd>hello@splitriverstudios.com</dd>
+    </dl>
+  </section>
+
+  <section id="contact" class="wrap">
+    <h2>Get in touch</h2>
+    <p>Questions, bug reports and business inquiries all reach us at the same address.</p>
+    <a class="btn" href="mailto:hello@splitriverstudios.com">Email us</a>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Split River Studios LLC</p>
+  <a href="#top">Back to top</a>
+</footer>
+
+<script>
+{
+  // Draws one river that splits around the page content and rejoins at the footer.
+  const svg = document.getElementById('river'), foot = document.querySelector('footer');
+  const clamp = (a, v, b) => Math.max(a, Math.min(v, b));
+  const ease = t => { t = clamp(0, t, 1); return t * t * (3 - 2 * t); };
+  let H = 0, boat = null, at = null;
+
+  function draw() {
+    const W = document.documentElement.clientWidth;
+    H = document.body.offsetHeight;
+    const mid = W / 2, fork = clamp(230, W * .27, 340), end = foot.offsetTop + 6, start = 62;
+    const w = clamp(20, W * .085 - 13, 96), D = Math.min(mid - w * .5, 600), amp = Math.min(20, W * .012);
+    const open = y => Math.min(ease((y - start) / fork), ease((end - y) / fork));
+    const x = (y, s) => mid + s * D * open(y) + open(y) * amp * (Math.sin(y / 170 + s) + .5 * Math.sin(y / 71 + 2 * s));
+    at = y => ({ x: x(y, 1), a: Math.atan2(12, x(y + 6, 1) - x(y - 6, 1)) * 180 / Math.PI, k: clamp(.5, w / 80, 1) });
+
+    const L = [], R = [];
+    for (let y = -20; y <= H + 20; y += 8) { L.push(x(y, -1).toFixed(1) + ' ' + y); R.push(x(y, 1).toFixed(1) + ' ' + y); }
+    const both = 'M' + L.join('L') + 'M' + R.join('L');
+    const isle = 'M' + L.join('L') + 'L' + [...R].reverse().join('L') + 'Z';
+    const ribbon = (c, n, extra = '') => `<path d="${both}" fill="none" stroke="${c}" stroke-width="${n}" stroke-linejoin="round" ${extra}/>`;
+
+    // Trees, scattered the same way every time
+    let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+    const trees = [];
+    const put = (tx, ty, r) => trees.push([tx, ty, r]);
+    for (let i = 0, n = Math.min(900, W * H / 5200); i < n; i++) {
+      const tx = rnd() * W, ty = rnd() * H, r = 9 + rnd() * 15;
+      const off = Math.abs(tx - mid), edge = D * open(ty), bank = w * .5 + amp * 1.5 + r + 14;
+      const slope = 1 + 1.6 * (open(ty) > .02 && open(ty) < .98 ? 1 : 0);
+      if (Math.sin(tx / 90) + Math.sin(ty / 130 + tx / 200) < -.5) continue;
+      const nearBar = ty < 86 || ty > foot.offsetTop - 20;
+      if (off > edge + bank * slope && !nearBar) put(tx, ty, r);
+      else if (off < edge - bank * slope && ty > end - fork * .5) put(tx, ty, r * .8);
+    }
+    if (W > 900) put(mid - 26, 243, 17), put(mid + 14, 232, 12), put(mid + 34, 256, 20); // grove at the fork
+    trees.sort((a, b) => a[1] - b[1]);
+    const wood = trees.map(([a, b, r]) => `<circle cx="${a + r * .45}" cy="${b + r * .5}" r="${r}" fill="#0c2a1d" opacity=".28"/><circle cx="${a}" cy="${b}" r="${r}" fill="#2b7a51"/><circle cx="${a - r * .25}" cy="${b - r * .28}" r="${r * .58}" fill="#4c9f69"/>`).join('');
+
+    svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    svg.innerHTML = `<rect width="${W}" height="${H}" fill="#1f5a41"/><path d="${isle}" fill="#f1f5e4"/>`
+      + ribbon('#e8d59a', w + Math.min(14, w * .35)) + ribbon('#3aa6d6', w) + ribbon('#2389be', w * .5)
+      + [[-.3, '34 210 14 150', 0], [.08, '22 260 40 190', 130], [.33, '16 180 30 240', 60]].map(([o, dash, at]) =>
+        ribbon('#d3f0fb', Math.max(1.2, w * .025), `transform="translate(${o * w} 0)" stroke-dasharray="${dash}" stroke-dashoffset="${at}" stroke-linecap="round" opacity=".75"`)).join('')
+      + wood
+      + `<g id="boat"><ellipse cx="4" cy="6" rx="27" ry="8" fill="#0b3f5c" opacity=".35"/><path d="M-30 0Q-14-11 0-11T30 0Q14 11 0 11T-30 0Z" fill="#ff6b4a"/><path d="M-20 0Q-9-6 0-6T20 0Q9 6 0 6T-20 0Z" fill="#8f2d18"/><path d="M-7-6V6M8-6V6" stroke="#ffd2c4" stroke-width="3"/></g>`;
+    boat = svg.querySelector('#boat'); row();
+  }
+
+  // The canoe travels downstream as you scroll
+  function row() {
+    if (!boat) return;
+    const max = H - innerHeight, p = max > 0 ? clamp(0, scrollY / max, 1) : 0;
+    const y = 175 + (H - 40 - 175) * p, q = at(y);
+    boat.setAttribute('transform', `translate(${q.x} ${y}) rotate(${q.a}) scale(${q.k})`);
+  }
+
+  draw();
+  const watch = new ResizeObserver(draw); watch.observe(document.body);
+  addEventListener('scroll', row, { passive: true });
+}
+</script>
+</body>
+</html>
